@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mood Light Cafe — a premium cafe experience on Boring Road, Patna. Coffee, comfort and unforgettable moments.">
+  <title>Mood Light Cafe | Boring Road, Patna</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="loader" aria-hidden="true">
+    <div class="loader-mark">ML</div>
+  </div>
+
+  <header class="header" id="header">
+    <a class="brand" href="#home" aria-label="Mood Light Cafe home">
+      <span class="brand-mark">ML</span>
+      <span class="brand-copy"><strong>Mood Light</strong><small>CAFE · PATNA</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main navigation">
+      <a href="#about">Our Story</a>
+      <a href="#menu">Menu</a>
+      <a href="#ambience">Ambience</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a class="header-cta" href="#reserve">Reserve a Table <span>↗</span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow reveal">Boring Road · Patna</p>
+        <h1 class="reveal">A little light.<br><em>A lot of mood.</em></h1>
+        <p class="hero-text reveal">A warm escape for slow mornings, meaningful conversations and food that feels like a celebration.</p>
+        <div class="hero-actions reveal">
+          <a class="button button-light" href="#menu">Explore our menu <span>→</span></a>
+          <a class="text-link" href="#visit">Find us <span>↗</span></a>
+        </div>
+      </div>
+      <div class="scroll-note"><span></span> Scroll to discover</div>
+      <div class="hero-rating">
+        <div class="stars">★★★★★</div>
+        <p>Loved by Patna<br><small>4.8 on Google</small></p>
+      </div>
+    </section>
+
+    <section class="intro section" id="about">
+      <div class="intro-label reveal">
+        <span>01</span>
+        <p>THE MOOD<br>BEHIND THE LIGHT</p>
+      </div>
+      <div class="intro-copy reveal">
+        <p class="kicker">Welcome to Mood Light</p>
+        <h2>Not just a cafe.<br><em>A feeling.</em></h2>
+        <p>We created Mood Light as a pause from the rush of Patna—a thoughtfully designed space where every corner feels warm, every plate feels special and every moment is yours to enjoy.</p>
+        <a class="underlink" href="#ambience">Discover our space <span>→</span></a>
+      </div>
+      <div class="intro-image reveal">
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=85" alt="Warm, stylish cafe interior">
+        <span class="image-caption">Warmth in every detail</span>
+      </div>
+    </section>
+
+    <section class="experience section">
+      <div class="experience-head">
+        <div>
+          <p class="kicker reveal">Your perfect pause</p>
+          <h2 class="reveal">Made for every<br><em>kind of mood.</em></h2>
+        </div>
+        <p class="reveal">Whether you're catching up with old friends, finding a quiet corner for yourself or celebrating a little win—we have a place for you.</p>
+      </div>
+      <div class="mood-grid">
+        <article class="mood-card reveal">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=85" alt="Coffee and pastry">
+          <div><span>01</span><h3>Slow mornings</h3><p>Fresh coffee, warm bakes and nowhere to rush.</p></div>
+        </article>
+        <article class="mood-card reveal">
+          <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=900&q=85" alt="Friends enjoying a meal">
+          <div><span>02</span><h3>Long conversations</h3><p>Good food, soft light and stories that linger.</p></div>
+        </article>
+        <article class="mood-card reveal">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85" alt="Elegant cafe dining area">
+          <div><span>03</span><h3>Little celebrations</h3><p>Because ordinary days deserve something special.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="menu-section section" id="menu">
+      <div class="menu-title">
+        <p class="kicker reveal">From our kitchen</p>
+        <h2 class="reveal">Cravings,<br><em>beautifully served.</em></h2>
+      </div>
+      <div class="menu-tabs reveal" role="tablist">
+        <button class="tab active" data-category="coffee" role="tab">Coffee</button>
+        <button class="tab" data-category="comfort" role="tab">Comfort Food</button>
+        <button class="tab" data-category="dessert" role="tab">Desserts</button>
+      </div>
+      <div class="menu-content reveal">
+        <div class="menu-photo">
+          <img id="menu-image" src="https://images.unsplash.com/photo-1512568400610-62da28bc8a0c?auto=format&fit=crop&w=1000&q=85" alt="Signature coffee">
+          <span id="menu-photo-label">Signature coffee</span>
+        </div>
+        <div class="menu-list" id="menu-list"></div>
+      </div>
+      <p class="menu-note">Please ask our team about allergens and dietary preferences.</p>
+    </section>
+
+    <section class="quote-section">
+      <div class="quote-bg"></div>
+      <div class="quote-content reveal">
+        <span class="quote-mark">“</span>
+        <blockquote>Some places serve coffee.<br>We serve a <em>moment.</em></blockquote>
+        <p>— Mood Light Cafe</p>
+      </div>
+    </section>
+
+    <section class="ambience section" id="ambience">
+      <div class="ambience-head">
+        <div>
+          <p class="kicker reveal">Step inside</p>
+          <h2 class="reveal">Where every corner<br><em>has a story.</em></h2>
+        </div>
+        <p class="reveal">Warm textures, soft light and thoughtful details come together to create a space that feels both elevated and effortless.</p>
+      </div>
+      <div class="gallery">
+        <figure class="gallery-tall reveal">
+          <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c3?auto=format&fit=crop&w=1000&q=85" alt="Cafe seating">
+          <figcaption>Our cozy corners</figcaption>
+        </figure>
+        <figure class="gallery-small reveal">
+          <img src="https://images.unsplash.com/photo-149385767fab2-18c781a1f4c1?auto=format&fit=crop&w=900&q=85" alt="Cafe details">
+          <figcaption>Thoughtful details</figcaption>
+        </figure>
+        <figure class="gallery-wide reveal">
+          <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1100&q=85" alt="Cafe dining space">
+          <figcaption>Made for togetherness</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="reserve section" id="reserve">
+      <div class="reserve-bg"></div>
+      <div class="reserve-panel reveal">
+        <p class="kicker">Plan your visit</p>
+        <h2>Save your<br><em>favorite corner.</em></h2>
+        <p>Planning a date, a catch-up or a celebration? Tell us what you're dreaming of and we'll take care of the rest.</p>
+        <form id="reserve-form">
+          <div class="form-row">
+            <label>Name<input type="text" name="name" placeholder="Your name" required></label>
+            <label>Phone<input type="tel" name="phone" placeholder="+91 98765 43210" required></label>
+          </div>
+          <div class="form-row">
+            <label>Date<input type="date" name="date" required></label>
+            <label>Guests<select name="guests" required><option value="">Select</option><option>2 guests</option><option>3 guests</option><option>4 guests</option><option>5+ guests</option></select></label>
+          </div>
+          <button class="button button-dark" type="submit">Request a table <span>→</span></button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="visit section" id="visit">
+      <div class="visit-info reveal">
+        <p class="kicker">Come say hello</p>
+        <h2>Your next favorite<br><em>spot in Patna.</em></h2>
+        <div class="details">
+          <div><span>ADDRESS</span><p>Mood Light Cafe<br>Boring Road, Patna<br>Bihar 800001</p></div>
+          <div><span>HOURS</span><p>Monday – Sunday<br>10:00 AM – 11:00 PM</p></div>
+          <div><span>CONTACT</span><p>+91 98765 43210<br>hello@moodlightcafe.in</p></div>
+        </div>
+        <a class="button button-dark" href="https://maps.google.com/?q=Boring+Road+Patna" target="_blank" rel="noopener">Get directions <span>↗</span></a>
+      </div>
+      <div class="map-card reveal">
+        <div class="map-pattern"></div>
+        <div class="map-pin"><span>ML</span><i></i></div>
+        <p>We are here</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="brand-mark">ML</span>
+        <h2>A little light.<br><em>A lot of mood.</em></h2>
+      </div>
+      <div class="footer-links">
+        <div><span>EXPLORE</span><a href="#about">Our Story</a><a href="#menu">Menu</a><a href="#ambience">Ambience</a></div>
+        <div><span>VISIT</span><a href="#visit">Location</a><a href="#reserve">Reservations</a><a href="tel:+919876543210">Call Us</a></div>
+        <div><span>FOLLOW</span><a href="#" aria-label="Instagram">Instagram ↗</a><a href="#" aria-label="Facebook">Facebook ↗</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Mood Light Cafe. Made with warmth in Patna.</p>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
